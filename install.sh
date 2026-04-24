@@ -3,7 +3,7 @@
 set -e
 
 SKILLS_DIR="$HOME/.claude/skills"
-REPO_URL="https://raw.githubusercontent.com/marinv/7opaas-skills/main"
+REPO_URL="https://raw.githubusercontent.com/marinv/7opaas-skills/master"
 
 echo "Installing 7oPaaS skills for Claude Code..."
 

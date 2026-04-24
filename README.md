@@ -32,12 +32,12 @@ cp -r 7opaas-skills/skills/* .claude/skills/
 
 **macOS / Linux:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/marinv/7opaas-skills/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/marinv/7opaas-skills/master/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/marinv/7opaas-skills/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/marinv/7opaas-skills/master/install.ps1 | iex
 ```
 
 ## Usage

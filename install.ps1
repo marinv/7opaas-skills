@@ -2,7 +2,7 @@
 $ErrorActionPreference = "Stop"
 
 $SkillsDir = "$env:USERPROFILE\.claude\skills"
-$RepoUrl = "https://raw.githubusercontent.com/marinv/7opaas-skills/main"
+$RepoUrl = "https://raw.githubusercontent.com/marinv/7opaas-skills/master"
 
 Write-Host "Installing 7oPaaS skills for Claude Code..."
 
