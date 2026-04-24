@@ -30,8 +30,14 @@ cp -r 7opaas-skills/skills/* .claude/skills/
 
 ### Quick install (single command)
 
+**macOS / Linux:**
 ```bash
 curl -fsSL https://raw.githubusercontent.com/marinv/7opaas-skills/main/install.sh | bash
+```
+
+**Windows (PowerShell):**
+```powershell
+irm https://raw.githubusercontent.com/marinv/7opaas-skills/main/install.ps1 | iex
 ```
 
 ## Usage
